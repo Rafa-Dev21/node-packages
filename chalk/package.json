@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "chalk": "^5.6.2"
+  },
+  "name": "chalk",
+  "version": "1.0.0",
+  "main": "main.js",
+  "devDependencies": {},
+  "scripts": {
+    "start": "node main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
